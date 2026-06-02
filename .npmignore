@@ -1,0 +1,11 @@
+# Belt-and-suspenders: `files` in package.json already whitelists what ships,
+# but never let these leak even if `files` is removed.
+.secrets/
+extracted/
+jadx-out/
+jadx-bad/
+src/
+examples/
+*.apk
+tsconfig.json
+.gitignore

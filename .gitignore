@@ -1,0 +1,17 @@
+# secrets — real identity private key, live token, transfer keys. NEVER commit.
+.secrets/
+
+# build + deps
+node_modules/
+dist/
+
+# decompiler output / extracted apk contents
+extracted/
+jadx-out/
+jadx-bad/
+
+# third-party APK (copyright) + secrets
+*.apk
+
+# local tooling
+.claude/

@@ -1,0 +1,53 @@
+{
+  "name": "setlog-unofficial",
+  "version": "0.1.0",
+  "description": "Unofficial TypeScript client + CLI for the setlog API (reverse-engineered)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "setlog": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "API_NOTES.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "setlog",
+    "unofficial",
+    "api-client",
+    "e2e",
+    "x25519",
+    "chacha20-poly1305"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "cli": "node dist/cli.js",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@noble/ciphers": "^2.2.0",
+    "@noble/curves": "^2.2.0",
+    "@noble/hashes": "^2.2.0",
+    "ws": "^8.21.0"
+  }
+}
